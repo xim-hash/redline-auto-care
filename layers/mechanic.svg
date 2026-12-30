@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1600" viewBox="0 0 1600 1600">
+  <defs>
+    <linearGradient id="coat" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#10141c"/>
+      <stop offset="1" stop-color="#0a0d12"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Shadow under the pair -->
+  <ellipse cx="880" cy="1174" rx="330" ry="34" fill="#04050a" opacity="0.5"/>
+
+  <!-- Tool cart -->
+  <g>
+    <rect x="800" y="962" width="204" height="172" rx="12" fill="#141821" stroke="#1e232e" stroke-width="4"/>
+    <rect x="792" y="944" width="220" height="24" rx="9" fill="#1e232e"/>
+    <g fill="#1b202a" stroke="#2b3240" stroke-width="3">
+      <rect x="818" y="986" width="168" height="44" rx="6"/>
+      <rect x="818" y="1042" width="168" height="44" rx="6"/>
+      <rect x="818" y="1098" width="168" height="26" rx="6"/>
+    </g>
+    <g fill="#3a4150">
+      <rect x="862" y="1002" width="80" height="8" rx="4"/>
+      <rect x="862" y="1058" width="80" height="8" rx="4"/>
+      <rect x="862" y="1104" width="80" height="7" rx="3.5"/>
+    </g>
+    <rect x="792" y="944" width="220" height="6" rx="3" fill="#ff9226" opacity="0.65"/>
+    <path d="M806 952 L764 924" stroke="#2a303c" stroke-width="14" stroke-linecap="round"/>
+    <circle cx="828" cy="1152" r="19" fill="#0b0e13"/>
+    <circle cx="978" cy="1152" r="19" fill="#0b0e13"/>
+    <circle cx="828" cy="1152" r="7" fill="#39404f"/>
+    <circle cx="978" cy="1152" r="7" fill="#39404f"/>
+  </g>
+
+  <!-- Mechanic, in silhouette with the work light on his back -->
+  <g>
+    <!-- Legs, mid-stride -->
+    <g stroke="#0a0d12" stroke-width="36" stroke-linecap="round" fill="none">
+      <path d="M716 1004 L754 1156"/>
+      <path d="M700 1004 L654 1150"/>
+    </g>
+    <!-- Torso -->
+    <path d="M676 892 q40 -22 82 0 l14 88 q-54 20 -110 0 Z" fill="url(#coat)"/>
+    <!-- Arms: one pushing the cart, one holding a rag -->
+    <g stroke="#0a0d12" stroke-width="28" stroke-linecap="round" fill="none">
+      <path d="M748 916 L776 946"/>
+      <path d="M688 918 L666 986"/>
+    </g>
+    <!-- Head and cap -->
+    <circle cx="716" cy="850" r="37" fill="#0a0d12"/>
+    <path d="M679 844 q37 -44 74 -6 l2 12 q-40 -20 -76 6 Z" fill="#0a0d12"/>
+    <path d="M752 842 q24 4 30 18 l-32 6 Z" fill="#0a0d12"/>
+    <!-- Rim light down his back -->
+    <path d="M684 828 Q668 894 678 964 Q670 1030 664 1116" fill="none" stroke="#ff9226" stroke-width="5" stroke-linecap="round" opacity="0.55"/>
+    <path d="M679 844 q37 -44 74 -6" fill="none" stroke="#ff9226" stroke-width="4" stroke-linecap="round" opacity="0.7"/>
+  </g>
+</svg>

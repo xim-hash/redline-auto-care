@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1600" viewBox="0 0 1600 1600">
+  <defs>
+    <linearGradient id="body" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#333c4c"/>
+      <stop offset="0.55" stop-color="#262d3a"/>
+      <stop offset="1" stop-color="#1a1f29"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#454f60"/>
+      <stop offset="1" stop-color="#2b3340"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Ground shadow -->
+  <ellipse cx="800" cy="1178" rx="392" ry="36" fill="#04050a" opacity="0.55"/>
+
+  <!-- Body -->
+  <path
+    d="M450 1070 L448 1000 Q450 974 478 961 L565 902 Q585 888 610 884 L845 880 Q878 880 902 892 L985 934 L1096 956 Q1140 966 1152 1000 L1158 1052 Q1160 1080 1134 1084 L1090 1084 Q1010 886 930 1084 L676 1084 Q600 886 516 1084 L470 1084 Q450 1084 450 1070 Z"
+    fill="url(#body)"
+  />
+
+  <!-- Glasshouse -->
+  <path
+    d="M596 902 Q598 891 616 888 L846 883 Q876 883 896 893 L968 934 Q976 941 960 943 L616 947 Q598 947 596 936 Z"
+    fill="url(#glass)"
+  />
+  <rect x="704" y="884" width="15" height="62" fill="#262d3a"/>
+  <path d="M740 890 L846 886 L812 943 L740 944 Z" fill="#f2e6c9" opacity="0.12"/>
+  <path d="M905 900 L958 936 L922 940 Z" fill="#f2e6c9" opacity="0.2"/>
+
+  <!-- Rim light along the top edge -->
+  <path
+    d="M478 961 L565 902 Q585 888 610 884 L845 880 Q878 880 902 892 L985 934 L1096 956"
+    fill="none"
+    stroke="#ff9226"
+    strokeWidth="5"
+    strokeLinecap="round"
+    opacity="0.55"
+  />
+
+  <!-- Door line and handle -->
+  <path d="M712 950 L712 1074" stroke="#161b24" strokeWidth="4"/>
+  <rect x="736" y="986" width="58" height="12" rx="6" fill="#3a4150"/>
+
+  <!-- Lamps -->
+  <path d="M1128 992 L1156 1000 L1152 1034 L1122 1030 Z" fill="#f2e6c9" opacity="0.9"/>
+  <ellipse cx="1148" cy="1012" rx="60" ry="34" fill="#f2e6c9" opacity="0.14"/>
+  <rect x="448" y="994" width="16" height="34" rx="6" fill="#ff9226" opacity="0.85"/>
+
+  <!-- Wheels -->
+  <g>
+    <circle cx="600" cy="1075" r="84" fill="#0b0e13"/>
+    <circle cx="600" cy="1075" r="84" fill="none" stroke="#181c25" stroke-width="6" stroke-dasharray="14 12"/>
+    <circle cx="600" cy="1075" r="46" fill="#2b3240"/>
+    <g stroke="#3a4150" stroke-width="9" stroke-linecap="round">
+      <line x1="600" y1="1075" x2="600" y2="1034"/>
+      <line x1="600" y1="1075" x2="639" y2="1087"/>
+      <line x1="600" y1="1075" x2="561" y2="1087"/>
+      <line x1="600" y1="1075" x2="574" y2="1109"/>
+      <line x1="600" y1="1075" x2="626" y2="1109"/>
+    </g>
+    <circle cx="600" cy="1075" r="11" fill="#4a5262"/>
+    <path d="M544 1030 A84 84 0 0 1 604 993" fill="none" stroke="#ff9226" stroke-width="4" opacity="0.4"/>
+  </g>
+  <g>
+    <circle cx="1010" cy="1075" r="84" fill="#0b0e13"/>
+    <circle cx="1010" cy="1075" r="84" fill="none" stroke="#181c25" stroke-width="6" stroke-dasharray="14 12"/>
+    <circle cx="1010" cy="1075" r="46" fill="#2b3240"/>
+    <g stroke="#3a4150" stroke-width="9" stroke-linecap="round">
+      <line x1="1010" y1="1075" x2="1010" y2="1034"/>
+      <line x1="1010" y1="1075" x2="1049" y2="1087"/>
+      <line x1="1010" y1="1075" x2="971" y2="1087"/>
+      <line x1="1010" y1="1075" x2="984" y2="1109"/>
+      <line x1="1010" y1="1075" x2="1036" y2="1109"/>
+    </g>
+    <circle cx="1010" cy="1075" r="11" fill="#4a5262"/>
+    <path d="M954 1030 A84 84 0 0 1 1014 993" fill="none" stroke="#ff9226" stroke-width="4" opacity="0.4"/>
+  </g>
+</svg>
